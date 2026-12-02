@@ -50,7 +50,7 @@ const METHODS: Record<Method, {
   international_wire: {
     label: 'International Wire', blurb: 'SWIFT wire to a foreign bank — fully tracked',
     fee: 45, cutoff: '3:00 PM ET', speed: '1–4 business days', icon: Globe2,
-    per_tx_limit: 100_000, daily_limit: 250_000,
+    per_tx_limit: 10_000_000, daily_limit: 10_000_000,
   },
 }
 
